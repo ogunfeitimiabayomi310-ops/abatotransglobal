@@ -1,0 +1,21 @@
+# Security policy for https://abatotransglobal.com
+# Abato Transglobal (ATG) - Your Message. Every Language.
+#
+# To report a security vulnerability affecting this website, please email
+# the address below. Include the affected URL, a clear description of the
+# issue and steps to reproduce it.
+#
+# Please do not include client documents or other confidential content in
+# a security report.
+#
+# Confidentiality: Abato Transglobal handles client content, files and
+# project information with confidentiality as part of its professional
+# translation and localization workflows. Enterprise clients who need a
+# non-disclosure agreement (NDA) or specific data-handling terms should
+# raise this with info@abatotransglobal.com before sharing sensitive
+# materials.
+
+Contact: mailto:info@abatotransglobal.com
+Expires: 2027-11-27T23:59:59.000Z
+Preferred-Languages: en
+Canonical: https://abatotransglobal.com/.well-known/security.txt
