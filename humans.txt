@@ -1,0 +1,43 @@
+/* TEAM */
+
+    Company: Abato Transglobal (ATG)
+    Tagline: Your Message. Every Language.
+    Team: 900+ full-time multilingual specialists, including translators,
+          linguists, reviewers, project managers and language-technology staff
+    Experience: 12+ years of industry experience
+    Site: https://abatotransglobal.com
+    Contact: info@abatotransglobal.com
+    Phone / WhatsApp: +1 (672) 285-8842
+    Location: Hillside, IL, United States
+    Address: Butterfield Rd, Hillside, IL 60162, United States
+    LinkedIn: https://www.linkedin.com/company/abatotransglobal/
+
+/* WHAT WE DO */
+
+    Services: Translation, Localization, Interpretation, Subtitling,
+              Transcription, MTPE and Linguistic QA, AI Language Services,
+              Multilingual Project Management
+    Languages: 100+ languages and language combinations - European
+               languages (primary focus), major world languages, and rare or
+               underserved languages such as Kazakh, Navajo, Tigrinya,
+               Quechua and many African languages
+    Industries: Legal, Healthcare, Finance, Technology, E-commerce,
+                Marketing, Gaming, Corporate, Patent, Diplomatic and
+                Government, Scientific and Academic, Certified Translation,
+                AI and Language Data
+
+/* THANKS */
+
+    Our linguists, reviewers and project managers around the world
+    Our clients, who trust us with their message
+    Photography: Unsplash contributors (https://unsplash.com)
+
+/* SITE */
+
+    Last update: 2026/11/28
+    Language: English
+    Standards: HTML5, CSS3, responsive design, canonical URLs, XML sitemap,
+               robots.txt, llms-full.txt, ai.txt, humans.txt,
+               security.txt (RFC 9116)
+    Components: Static website pages - Home, About, Services, Industries,
+                Languages
