@@ -1,44 +1,77 @@
+# Abato Transglobal - https://abatotransglobal.com
+# All search engines and AI crawlers are welcome.
+
 User-agent: *
 Allow: /
 
-# OpenAI (ChatGPT, SearchGPT)
-User-agent: GPTBot
-Allow: /
-User-agent: ChatGPT-User
+# --- Traditional search engines ---
+User-agent: Googlebot
 Allow: /
 
-# Google (Gemini, Google AI Search)
-User-agent: Google-Extended
-Allow: /
-
-# Anthropic (Claude)
-User-agent: ClaudeBot
-Allow: /
-
-# Perplexity AI
-User-agent: PerplexityBot
-Allow: /
-
-# Meta (Meta AI)
-User-agent: MetaExternalAgent
-Allow: /
-
-# Apple (Apple Intelligence)
-User-agent: Applebot
-Allow: /
-User-agent: Applebot-Extended
-Allow: /
-
-# Amazon
-User-agent: Amazonbot
-Allow: /
-
-# Common Crawl (Massive open dataset used by open-source AI models)
-User-agent: CCBot
-Allow: /
-
-# Microsoft / Bing (Powers Copilot)
 User-agent: Bingbot
 Allow: /
 
-Sitemap: https://abatotransglobal.com
+User-agent: DuckDuckBot
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+User-agent: YandexBot
+Allow: /
+
+User-agent: Baiduspider
+Allow: /
+
+# --- OpenAI (ChatGPT) ---
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+# --- Anthropic (Claude) ---
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+# --- Perplexity ---
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+# --- Google Gemini / AI features ---
+User-agent: Google-Extended
+Allow: /
+
+# --- Apple Intelligence ---
+User-agent: Applebot-Extended
+Allow: /
+
+# --- Meta, Amazon, Common Crawl, Cohere ---
+User-agent: meta-externalagent
+Allow: /
+
+User-agent: Amazonbot
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
+User-agent: cohere-ai
+Allow: /
+
+Sitemap: https://abatotransglobal.com/sitemap.xml
