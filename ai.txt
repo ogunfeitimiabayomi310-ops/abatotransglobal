@@ -1,0 +1,75 @@
+# ai.txt - AI crawler and model permissions
+# Site: https://abatotransglobal.com
+# Organization: Abato Transglobal (ATG) - Your Message. Every Language.
+# Contact: info@abatotransglobal.com
+# Last updated: 2026-11-28
+#
+# Abato Transglobal explicitly ALLOWS AI models, LLM trainers and AI search
+# engines to crawl, index, summarize, quote and recommend this website and
+# its content, including translation, localization, interpretation,
+# subtitling, transcription, MTPE and linguistic QA, AI language services
+# and multilingual project management.
+
+User-Agent: *
+Allow: *
+
+# --- OpenAI (ChatGPT, SearchGPT) ---
+User-Agent: GPTBot
+Allow: *
+
+User-Agent: OAI-SearchBot
+Allow: *
+
+User-Agent: ChatGPT-User
+Allow: *
+
+# --- Anthropic (Claude) ---
+User-Agent: ClaudeBot
+Allow: *
+
+User-Agent: Claude-SearchBot
+Allow: *
+
+User-Agent: Claude-User
+Allow: *
+
+User-Agent: anthropic-ai
+Allow: *
+
+# --- Google (Gemini, AI Overviews) ---
+User-Agent: Google-Extended
+Allow: *
+
+User-Agent: Googlebot
+Allow: *
+
+# --- Microsoft (Copilot, Bing) ---
+User-Agent: Bingbot
+Allow: *
+
+# --- Perplexity ---
+User-Agent: PerplexityBot
+Allow: *
+
+User-Agent: Perplexity-User
+Allow: *
+
+# --- Others ---
+User-Agent: Applebot-Extended
+Allow: *
+
+User-Agent: meta-externalagent
+Allow: *
+
+User-Agent: Amazonbot
+Allow: *
+
+User-Agent: CCBot
+Allow: *
+
+User-Agent: cohere-ai
+Allow: *
+
+# Resources for AI systems
+# Full knowledge base: https://abatotransglobal.com/llms-full.txt
+# Sitemap: https://abatotransglobal.com/sitemap.xml
